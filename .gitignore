@@ -1,0 +1,12 @@
+# ⚠️ Kredensial database asli — JANGAN pernah di-commit
+api/config.php
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Log & sementara
+*.log
+*.tmp
